@@ -20,4 +20,4 @@ jobs:
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
           destination-folder: LeetCode
           verbose: true
-          commit-header: "[LeetCode Sync]"
+          commit-header: "[Main Sync]"
